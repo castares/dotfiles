@@ -133,6 +133,7 @@
     "detect_venv": {
       "on": {
         "directories": [".env", ".venv", "venv"],
+        "activate_script": "default",
       },
     },
     "env": {
