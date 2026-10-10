@@ -82,7 +82,6 @@ behind = "⇣${count}"
 
 [python]
 symbol = "󰌠 "
-pyenv_version_name = true
 
 [gcloud]
 symbol = " "
