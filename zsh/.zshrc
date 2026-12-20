@@ -189,14 +189,6 @@ eval "`fnm env`"
 eval "$(starship init zsh)"
 # <<< Starship <<<
 
-# >>> Pyenv >>>
-export PYENV_ROOT="$HOME/.pyenv"
-export PYENV_VIRTUALENV_DISABLE_PROMPT=1
-[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
-eval "$(pyenv init -)"
-eval "$(pyenv virtualenv-init -)"
-# <<< Pyenv <<<
-
 # >>> Terraform >>>
 complete -o nospace -C /usr/bin/terraform terraform
 # <<< Terraform <<<
@@ -225,3 +217,5 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME:$PATH" ;;
 esac
 # pnpm end
+
+export CLAUDE_CODE_SYNC_SKILLS=1
