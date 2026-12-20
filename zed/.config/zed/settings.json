@@ -12,7 +12,7 @@
     "model_parameters": [],
   },
   "git_panel": {
-    "dock": "left",
+    "dock": "right",
   },
   "diff_view_style": "unified",
   "agent_servers": {
